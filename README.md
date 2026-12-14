@@ -1,32 +1,19 @@
-# React + TypeScript + Vite
+# Kasa
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Kasa est un site web dynamique pour une agence de voyage, réalisé dans le cadre de ma formation OpenClassrooms.
 
-Currently, two official plugins are available:
+L’interface est construite avec des composants réutilisables et organisée en application monopage (SPA).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Technologies** · React, TypeScript et Vite
 
-## React Compiler
+## Lancer le projet en local
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Avec Node.js et npm installés, cloner ou télécharger le dépôt. 
+Depuis le dossier qui contient `package.json`, exécuter les commandes suivantes.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Ouvrir l’adresse affichée par Vite dans le navigateur.
